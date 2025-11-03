@@ -1,0 +1,28 @@
+{
+  "name": "react-chart-app",
+  "version": "1.0.0",
+  "description": "A social media trend detection dashboard using React and Chart.js.",
+  "main": "src/App.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "chart.js": "^3.6.0",
+    "react-chartjs-2": "^3.0.4"
+  },
+  "devDependencies": {
+    "vite": "^2.6.4"
+  },
+  "keywords": [
+    "react",
+    "chart",
+    "dashboard",
+    "data visualization"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
